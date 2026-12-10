@@ -29,16 +29,18 @@ async function pruneOldPingLogs() {
 async function runMonitoringCycle() {
   if (isRunningCycle) {
     console.warn('[CRON] Previous monitoring cycle is still in progress. Skipping overlapping tick.');
-    return;
+    return { checked: 0, skipped: true };
   }
 
   isRunningCycle = true;
+  let checkedCount = 0;
   try {
     const dueMonitors = await getDueMonitors();
     if (dueMonitors.length === 0) {
-      return;
+      return { checked: 0, skipped: false };
     }
 
+    checkedCount = dueMonitors.length;
     console.log(`[CRON] Checking ${dueMonitors.length} due monitor(s)...`);
 
     // Jalankan secara paralel terkontrol (concurrency batch 10) agar cepat namun aman untuk koneksi DB/network
@@ -55,8 +57,10 @@ async function runMonitoringCycle() {
         })
       );
     }
+    return { checked: checkedCount, skipped: false };
   } catch (error) {
     console.error('[CRON] Monitoring cycle encountered an error:', error.message);
+    throw error;
   } finally {
     isRunningCycle = false;
   }
