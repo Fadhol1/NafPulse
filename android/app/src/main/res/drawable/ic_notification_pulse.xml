@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Heartbeat / Uptime Pulse Icon -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M3,13h3.5l2.2,-5.5L12,18l3,-7.5L16.5,13H21v-2h-3.2L15,6.5L12,14L8.7,3.5L5.2,11H3V13z" />
+</vector>

@@ -1,0 +1,24 @@
+{
+  "_comment": "Salin file google-services.json asli dari Firebase Console ke android/app/google-services.json dengan package_name: com.naufal.nafpulse",
+  "project_info": {
+    "project_number": "123456789012",
+    "project_id": "nafpulse-your-project-id",
+    "storage_bucket": "nafpulse-your-project-id.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:abcdef1234567890",
+        "android_client_info": {
+          "package_name": "com.naufal.nafpulse"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyYourFirebaseAndroidApiKeyHere"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}

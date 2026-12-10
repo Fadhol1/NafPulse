@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NafPulse</string>
+    <string name="default_notification_channel_id">nafpulse_critical_alerts</string>
+    <string name="notification_channel_name">NafPulse Critical Uptime Alerts</string>
+    <string name="notification_channel_desc">Notifikasi prioritas tinggi saat server/API DOWN atau kembali ONLINE</string>
+    <string name="widget_description">Pantau status UP/DOWN dan latensi server langsung dari layar utama</string>
+</resources>

@@ -1,0 +1,18 @@
+# Node / Backend
+node_modules/
+backend/.env
+backend/serviceAccountKey.json
+*.log
+
+# Android / Gradle
+.gradle/
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+android/.idea/
+*.iml
+*.apk
+*.aab
+# Keep mock or placeholder notice if desired, ignore real production secrets if needed
+# android/app/google-services.json
